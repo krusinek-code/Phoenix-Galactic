@@ -18,7 +18,8 @@
     "created_on": "Creation date explicitly supplied or confirmed by the artist as the meaning of the displayed date; publication dates are not inferred from it.",
     "plays_displayed": "Abbreviated play count transcribed exactly as displayed by Suno, e.g. 1.4K; no exact integer is inferred.",
     "suno_version_label": "Label shown by Suno, such as COVER. This does not assert a particular original source, rights status, or version lineage.",
-    "cover_source": "Artist-confirmed source ownership. Current artist convention: Suno COVER labels in the Phoenix Galactic catalog refer to the artist's own material unless the artist explicitly identifies an exception. Individual exceptions should be recorded explicitly; source recording IDs may remain unknown."
+    "cover_source": "Artist-confirmed source ownership. Current artist convention: Suno COVER labels in the Phoenix Galactic catalog refer to the artist's own material unless the artist explicitly identifies an exception. Individual exceptions should be recorded explicitly; source recording IDs may remain unknown.",
+    "saves": "Displayed playlist save count as of tracklist_observed_on."
   },
   "summary": {
     "official_collection_count": 91,
@@ -656,8 +657,112 @@
       "title": "[LP] Nowhere To Go",
       "status": "official",
       "track_count": 8,
-      "songs": null,
-      "format": "LP"
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "vanishing-act-cover",
+          "title": "Vanishing Act (Cover)",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-31",
+          "created_on": "2025-12-31",
+          "duration": "2:37",
+          "plays": 726,
+          "displayed_style": "Synth Funk",
+          "suno_version_label": "COVER",
+          "cover_source": "artist_original"
+        },
+        {
+          "position": 2,
+          "song_id": "flow-disruption",
+          "title": "Flow Disruption",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-01",
+          "created_on": "2026-01-01",
+          "date_note": "Suno displayed Jan 1 without a year; 2026 inferred from capture date and adjacent 2025 entries.",
+          "duration": "2:49",
+          "plays": 824,
+          "displayed_style": "Synth Funk",
+          "suno_version_label": "COVER",
+          "cover_source": "artist_original"
+        },
+        {
+          "position": 3,
+          "song_id": "truth-with-nowhere-to-go",
+          "title": "Truth With Nowhere To Go",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-31",
+          "created_on": "2025-12-31",
+          "duration": "3:29",
+          "plays": 522,
+          "displayed_style": "Funk"
+        },
+        {
+          "position": 4,
+          "song_id": "if-it-costs-alignment",
+          "title": "If It Costs Alignment",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-01",
+          "created_on": "2026-01-01",
+          "date_note": "Suno displayed Jan 1 without a year; 2026 inferred from capture date and adjacent 2025 entries.",
+          "duration": "4:10",
+          "plays": 576,
+          "displayed_style": "Funk",
+          "suno_version_label": "COVER",
+          "cover_source": "artist_original"
+        },
+        {
+          "position": 5,
+          "song_id": "eat-the-truth",
+          "title": "Eat The Truth",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-01",
+          "created_on": "2026-01-01",
+          "date_note": "Suno displayed Jan 1 without a year; 2026 inferred from capture date and adjacent 2025 entries.",
+          "duration": "3:19",
+          "plays": 702,
+          "displayed_style": "Funk"
+        },
+        {
+          "position": 6,
+          "song_id": "misread",
+          "title": "Misread",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-01",
+          "created_on": "2026-01-01",
+          "date_note": "Suno displayed Jan 1 without a year; 2026 inferred from capture date and adjacent 2025 entries.",
+          "duration": "5:19",
+          "plays": 572,
+          "displayed_style": "Synth Funk"
+        },
+        {
+          "position": 7,
+          "song_id": "smoke-signals",
+          "title": "Smoke Signals",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-01",
+          "created_on": "2026-01-01",
+          "date_note": "Suno displayed Jan 1 without a year; 2026 inferred from capture date and adjacent 2025 entries.",
+          "duration": "2:57",
+          "plays": 594,
+          "displayed_style": "Synth Funk"
+        },
+        {
+          "position": 8,
+          "song_id": "truth-warriors",
+          "title": "Truth Warriors",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-01",
+          "created_on": "2026-01-01",
+          "date_note": "Suno displayed Jan 1 without a year; 2026 inferred from capture date and adjacent 2025 entries.",
+          "duration": "2:04",
+          "plays_displayed": "1.3K",
+          "displayed_style": "Synthwave"
+        }
+      ],
+      "format": "LP",
+      "playlist_created_on": "2025-12-31",
+      "tracklist_observed_on": "2026-12-31",
+      "saves": 1
     },
     {
       "id": "singles",
