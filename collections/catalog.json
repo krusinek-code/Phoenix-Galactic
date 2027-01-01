@@ -8,11 +8,13 @@
   "semantics": {
     "status": "Official means artist-designated as present in the official Suno release catalog by the observation date; it does not establish the individual release date, DSP distribution, or that every track entry is a distinct composition.",
     "track_count": "Suno's displayed songs count, including any alternate recordings or repeated songs; counts are not a deduplicated song total.",
-    "songs": "null means track membership has not yet been inventoried; it is not an empty tracklist.",
+    "songs": "null means track membership has not yet been inventoried; an array represents ordered track entries observed in the playlist. song_id is a provisional reference to a canonical song record, which may not yet have a lyric file.",
     "id": "Provisional local collection identifiers; collection IDs and song IDs are separate namespaces. Exact Suno playlist IDs/URLs have not been collected.",
     "title": "Transcribed from the screenshot, with visible platform markers preserved. Truncated or ambiguous titles are flagged in title_note.",
     "order": "Profile display order at observation, not asserted chronological release order.",
-    "scope": "Visible labeled playlists only; this is not an inventory of unpublished work or all profile songs."
+    "scope": "Visible labeled playlists only; this is not an inventory of unpublished work or all profile songs.",
+    "suno_displayed_date": "Date shown on the platform beside a published track; this is recorded as displayed, not independently verified as the original release date.",
+    "plays": "Displayed play count at the collection's tracklist_observed_on date, not a permanent or current metric."
   },
   "summary": {
     "official_collection_count": 91,
@@ -674,8 +676,164 @@
       "title": "[LP] Star Train",
       "status": "official",
       "track_count": 15,
-      "songs": null,
-      "format": "LP"
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "clarity",
+          "title": "Clarity",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-04",
+          "duration": "2:33",
+          "plays": 541,
+          "displayed_style": "Sad"
+        },
+        {
+          "position": 2,
+          "song_id": "eyes-across-a-room",
+          "title": "Eyes Across A Room",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-04",
+          "duration": "2:50",
+          "plays": 620,
+          "displayed_style": "New Retro Wave Powerful Guitars Sad Good Vibe Silky...",
+          "displayed_style_truncated": true
+        },
+        {
+          "position": 3,
+          "song_id": "blindfold",
+          "title": "Blindfold",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-04",
+          "duration": "3:16",
+          "plays": 321,
+          "displayed_style": "Pop"
+        },
+        {
+          "position": 4,
+          "song_id": "fall-away",
+          "title": "Fall Away",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-04",
+          "duration": "2:56",
+          "plays": 415,
+          "displayed_style": "Electronic"
+        },
+        {
+          "position": 5,
+          "song_id": "breathing-liminal",
+          "title": "Breathing Liminal",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-04",
+          "duration": "3:04",
+          "plays": 391,
+          "displayed_style": "Calm"
+        },
+        {
+          "position": 6,
+          "song_id": "dusty-mirror",
+          "title": "Dusty Mirror",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-04",
+          "duration": "2:19",
+          "plays": 325,
+          "displayed_style": "Indie Rock"
+        },
+        {
+          "position": 7,
+          "song_id": "glasses",
+          "title": "Glasses",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-04",
+          "duration": "4:00",
+          "plays": 287,
+          "displayed_style": "Female Dreamy"
+        },
+        {
+          "position": 8,
+          "song_id": "wild-at-the-edge",
+          "title": "Wild at the Edge",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-04",
+          "duration": "2:40",
+          "plays": 589,
+          "displayed_style": "Pop-Rock"
+        },
+        {
+          "position": 9,
+          "song_id": "star-train",
+          "title": "Star Train",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-04",
+          "duration": "3:54",
+          "plays": 647,
+          "displayed_style": "Dreamy"
+        },
+        {
+          "position": 10,
+          "song_id": "let-lanterns-hum",
+          "title": "Let lanterns hum",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-04",
+          "duration": "4:17",
+          "plays": 444,
+          "displayed_style": "Upberat"
+        },
+        {
+          "position": 11,
+          "song_id": "verse-1",
+          "title": "Verse 1",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-04",
+          "duration": "3:49",
+          "plays": 468,
+          "displayed_style": "Calm"
+        },
+        {
+          "position": 12,
+          "song_id": "how-dare-you-look-my-way",
+          "title": "How Dare You Look My Way",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-04",
+          "duration": "3:38",
+          "plays": 403,
+          "displayed_style": "Synth-Driven With Lush Pads And A Pulsing Bassline"
+        },
+        {
+          "position": 13,
+          "song_id": "burning-bright",
+          "title": "Burning Bright",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-04",
+          "duration": "5:27",
+          "plays": 579,
+          "displayed_style": "Sad"
+        },
+        {
+          "position": 14,
+          "song_id": "fin",
+          "title": "~Fin",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-04",
+          "duration": "3:31",
+          "plays": 536,
+          "displayed_style": "Harmony"
+        },
+        {
+          "position": 15,
+          "song_id": "credits-throwback",
+          "title": "Credits (Throwback)",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-04",
+          "duration": "4:08",
+          "plays": 733,
+          "displayed_style": "Funk Good Vibe Silky Female Vocals New Retro Wave...",
+          "displayed_style_truncated": true
+        }
+      ],
+      "format": "LP",
+      "description": "A girl who lost her voice steps into the machine, traveling back through time to find the part of herself that went silent.",
+      "playlist_created_on": "2025-12-04",
+      "tracklist_observed_on": "2026-12-31"
     }
   ],
   "excluded": [
