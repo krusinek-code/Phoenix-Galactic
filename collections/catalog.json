@@ -17,7 +17,8 @@
     "plays": "Displayed play count at the collection's tracklist_observed_on date, not a permanent or current metric.",
     "created_on": "Creation date explicitly supplied or confirmed by the artist as the meaning of the displayed date; publication dates are not inferred from it.",
     "plays_displayed": "Abbreviated play count transcribed exactly as displayed by Suno, e.g. 1.4K; no exact integer is inferred.",
-    "suno_version_label": "Label shown by Suno, such as COVER. This does not assert a particular original source, rights status, or version lineage."
+    "suno_version_label": "Label shown by Suno, such as COVER. This does not assert a particular original source, rights status, or version lineage.",
+    "cover_source": "Artist-confirmed source ownership. Current artist convention: Suno COVER labels in the Phoenix Galactic catalog refer to the artist's own material unless the artist explicitly identifies an exception. Individual exceptions should be recorded explicitly; source recording IDs may remain unknown."
   },
   "summary": {
     "official_collection_count": 91,
@@ -682,7 +683,10 @@
           "duration": "3:24",
           "plays": 785,
           "displayed_style": "Intro",
-          "suno_version_label": "COVER"
+          "suno_version_label": "COVER",
+          "cover_source": "artist_original",
+          "source_vocals": "artist_uploaded_real_vocals",
+          "output_vocals": "synthesized"
         },
         {
           "position": 2,
@@ -694,7 +698,8 @@
           "duration": "1:28",
           "plays": 559,
           "displayed_style": "Calm",
-          "suno_version_label": "COVER"
+          "suno_version_label": "COVER",
+          "cover_source": "artist_original"
         },
         {
           "position": 3,
@@ -717,7 +722,8 @@
           "duration": "2:43",
           "plays_displayed": "1.2K",
           "displayed_style": "Synth Funk",
-          "suno_version_label": "COVER"
+          "suno_version_label": "COVER",
+          "cover_source": "artist_original"
         },
         {
           "position": 5,
@@ -731,7 +737,8 @@
           "displayed_style": "Synth Funk",
           "suno_version_label": "COVER",
           "displayed_title": "No Hotels in Outer Spa...",
-          "title_note": "Provisional expansion of a truncated title; pending artist confirmation."
+          "title_note": "Provisional expansion of a truncated title; pending artist confirmation.",
+          "cover_source": "artist_original"
         },
         {
           "position": 6,
@@ -767,7 +774,8 @@
           "displayed_style": "Instrumental",
           "suno_version_label": "COVER",
           "displayed_title": "(Credits) No Hotels in O...",
-          "title_note": "Provisional expansion of a truncated title; pending artist confirmation."
+          "title_note": "Provisional expansion of a truncated title; pending artist confirmation.",
+          "cover_source": "artist_original"
         }
       ],
       "format": "LP",
