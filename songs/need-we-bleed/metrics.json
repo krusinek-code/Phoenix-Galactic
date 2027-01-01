@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "song_id": "need-we-bleed",
+  "platform": "Suno",
+  "observations": [
+    {
+      "logged_on": "2027-01-01",
+      "plays": 693,
+      "likes": 10,
+      "comments": 1,
+      "source": "artist_supplied_and_suno_screenshot"
+    }
+  ]
+}

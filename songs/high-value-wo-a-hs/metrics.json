@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "song_id": "high-value-wo-a-hs",
+  "platform": "Suno",
+  "observations": [
+    {
+      "logged_on": "2027-01-01",
+      "plays": 503,
+      "likes": 4,
+      "comments": 0,
+      "source": "artist_supplied_and_suno_screenshot"
+    }
+  ]
+}
