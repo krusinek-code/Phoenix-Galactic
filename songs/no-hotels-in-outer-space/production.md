@@ -9,3 +9,11 @@ Artist statement, December 31, 2026:
 - Suno version: cover of the artist's own demo.
 
 The concept credit and demo creation are recorded separately; no additional songwriting, performance or rights claims are inferred.
+
+## Demo development
+
+Additional artist statement, December 31, 2026:
+
+> I do love the space visa interruption a lot. the original start of the song was like..maybe a minute. I added lots of lyrics while creating the demo.
+
+The original starting piece was approximately a minute long, by the artist's recollection, and the artist expanded the lyrics during demo development.
