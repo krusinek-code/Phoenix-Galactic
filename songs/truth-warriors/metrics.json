@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "song_id": "truth-warriors",
+  "platform": "Suno",
+  "observations": [
+    {
+      "logged_on": "2026-12-31",
+      "plays_displayed": "1.3K",
+      "likes": 11,
+      "comments": 2,
+      "source": "artist_supplied_and_suno_screenshot"
+    }
+  ]
+}
