@@ -10,6 +10,7 @@ duration: 4:22
 styles: Phoenix Galactic, slow intro, dramatic, theatrical, scary, sad, angry, heavy synth, human pain, tragedy
 suno_version_label: COVER
 cover_source: artist_original
+cover_source_note: Artist confirms Suno COVER was used on their own song as a production technique to create the desired output; exact source recording unconfirmed.
 lyrics_match_song_id: buckaroo-cover
 ---
 

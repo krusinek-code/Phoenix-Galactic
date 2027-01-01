@@ -537,7 +537,8 @@
           "plays": 527,
           "displayed_style": "Phoenix Galactic",
           "suno_version_label": "COVER",
-          "cover_source": "artist_original"
+          "cover_source": "artist_original",
+          "cover_source_note": "Artist confirms Suno COVER was used on their own song as a production technique to create the desired output; exact source recording unconfirmed."
         },
         {
           "position": 2,
@@ -550,7 +551,8 @@
           "plays": 419,
           "displayed_style": "Synth-Pop",
           "suno_version_label": "COVER",
-          "cover_source": "artist_original"
+          "cover_source": "artist_original",
+          "cover_source_note": "Artist confirms Suno COVER was used on their own song as a production technique to create the desired output; exact source recording unconfirmed."
         },
         {
           "position": 3,
@@ -574,7 +576,8 @@
           "plays": 437,
           "displayed_style": "Phoenix Galactic",
           "suno_version_label": "COVER",
-          "cover_source": "artist_original"
+          "cover_source": "artist_original",
+          "cover_source_note": "Artist confirms Suno COVER was used on their own song as a production technique to create the desired output; exact source recording unconfirmed."
         },
         {
           "position": 5,
@@ -587,7 +590,8 @@
           "plays_displayed": "1.3K",
           "displayed_style": "Phoenix Galactic",
           "suno_version_label": "COVER",
-          "cover_source": "artist_original"
+          "cover_source": "artist_original",
+          "cover_source_note": "Artist confirms Suno COVER was used on their own song as a production technique to create the desired output; exact source recording unconfirmed."
         },
         {
           "position": 6,

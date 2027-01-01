@@ -10,6 +10,7 @@ duration: 3:58
 styles: Phoenix Galactic, slow intro, dramatic, theatrical, scary, sad, angry, heavy synth, human pain, tragedy, drip, rap verses, demonic, harps, circus music, fx, retro-futurism, hypnotic percussion, funky jazz, texture, synthwave, euphorisch
 suno_version_label: COVER
 cover_source: artist_original
+cover_source_note: Artist confirms Suno COVER was used on their own song as a production technique to create the desired output; exact source recording unconfirmed.
 ---
 
 # Buckaroo
