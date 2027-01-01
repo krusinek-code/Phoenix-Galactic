@@ -642,8 +642,51 @@
       "title": "[SP] Prescience",
       "status": "official",
       "track_count": 3,
-      "songs": null,
-      "format": "SP"
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "teacher-teacher",
+          "title": "Teacher, Teacher",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-10",
+          "created_on": "2026-01-10",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "3:49",
+          "plays_displayed": "1.1K",
+          "displayed_style": "Synth Funk"
+        },
+        {
+          "position": 2,
+          "song_id": "untitled-human-love",
+          "title": "Untitled (Human Love)",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-10",
+          "created_on": "2026-01-05",
+          "date_note": "Same recording as Human Love track 1 per artist. Prescience displays Jan 10; original collection displays Jan 5. Preserve the original recording date and the separate playlist-displayed date; the reason for the discrepancy is unconfirmed.",
+          "duration": "4:28",
+          "plays": 778,
+          "displayed_style": "Synth-Pop"
+        },
+        {
+          "position": 3,
+          "song_id": "black-lights",
+          "title": "Black Lights",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-12",
+          "created_on": "2026-01-12",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "1:21",
+          "plays": 911,
+          "displayed_style": "Retrowave",
+          "suno_version_label": "COVER",
+          "cover_source": "artist_original",
+          "source_url": "https://soundcloud.com/xastle/black-light-2018"
+        }
+      ],
+      "format": "SP",
+      "playlist_created_on": "2026-01-10",
+      "tracklist_observed_on": "2026-12-31",
+      "saves": 1
     },
     {
       "id": "human-love",
