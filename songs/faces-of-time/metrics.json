@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "song_id": "faces-of-time",
+  "platform": "Suno",
+  "observations": [
+    {
+      "logged_on": "2026-12-31",
+      "plays": 559,
+      "likes": 6,
+      "comments": 1,
+      "source": "artist_supplied_and_suno_screenshot"
+    }
+  ]
+}
