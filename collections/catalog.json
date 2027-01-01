@@ -19,7 +19,8 @@
     "plays_displayed": "Abbreviated play count transcribed exactly as displayed by Suno, e.g. 1.4K; no exact integer is inferred.",
     "suno_version_label": "Label shown by Suno, such as COVER. This does not assert a particular original source, rights status, or version lineage.",
     "cover_source": "Artist-confirmed source ownership. Current artist convention: Suno COVER labels in the Phoenix Galactic catalog refer to the artist's own material unless the artist explicitly identifies an exception. Individual exceptions should be recorded explicitly; source recording IDs may remain unknown.",
-    "saves": "Displayed playlist save count as of tracklist_observed_on."
+    "saves": "Displayed playlist save count as of tracklist_observed_on.",
+    "cover_source_type": "More specific provenance of a cover, when supplied by the artist. A value of artist_suno_generation indicates a prior Suno generation made by the artist; source recording ID may remain unknown."
   },
   "summary": {
     "official_collection_count": 91,
@@ -685,7 +686,8 @@
           "plays": 824,
           "displayed_style": "Synth Funk",
           "suno_version_label": "COVER",
-          "cover_source": "artist_original"
+          "cover_source": "artist_original",
+          "cover_source_type": "artist_suno_generation"
         },
         {
           "position": 3,
@@ -710,7 +712,8 @@
           "plays": 576,
           "displayed_style": "Funk",
           "suno_version_label": "COVER",
-          "cover_source": "artist_original"
+          "cover_source": "artist_original",
+          "cover_source_type": "artist_suno_generation"
         },
         {
           "position": 5,

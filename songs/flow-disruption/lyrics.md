@@ -9,6 +9,7 @@ suno_displayed_date: 2026-01-01
 date_note: Suno displayed Jan 1 without a year; 2026 inferred from collection context.
 suno_version_label: COVER
 cover_source: artist_original
+cover_source_type: artist_suno_generation
 duration: 2:49
 styles: sad, emotional highlights, layered textures, depth hooked, synth bass, vocal synth, no guitar, synth funk, sultry, mature sexy, no guitar, synth only, vocal layering, rhythmic
 ---

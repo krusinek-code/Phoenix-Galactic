@@ -9,6 +9,7 @@ suno_displayed_date: 2026-01-01
 date_note: Suno displayed Jan 1 without a year; 2026 inferred from collection context.
 suno_version_label: COVER
 cover_source: artist_original
+cover_source_type: artist_suno_generation
 duration: 4:10
 styles: emotional highlights, layered textures, depth hooked, synth bass, vocal synth, A funk-inspired track with lush analog pads and sculpted, rubbery sub-bass rides atop mid-tempo, industrial-flavored drums, Glitchy arcade bleeps and filtered synth riffs flit throughout, while female vocals move from intimate chest tones in verses to layered, breathy harmonies on the hook, Choruses expand into wide, airy synth leads and swelling pads, with hypnotic grooves and spacious FX that echo after each sung phrase, intensifying the track’s emotional, sensual, and moody industrial vibe
 ---
