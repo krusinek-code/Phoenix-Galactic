@@ -14,7 +14,10 @@
     "order": "Profile display order at observation, not asserted chronological release order.",
     "scope": "Visible labeled playlists only; this is not an inventory of unpublished work or all profile songs.",
     "suno_displayed_date": "Date shown on the platform beside a published track; this is recorded as displayed, not independently verified as the original release date.",
-    "plays": "Displayed play count at the collection's tracklist_observed_on date, not a permanent or current metric."
+    "plays": "Displayed play count at the collection's tracklist_observed_on date, not a permanent or current metric.",
+    "created_on": "Creation date explicitly supplied or confirmed by the artist as the meaning of the displayed date; publication dates are not inferred from it.",
+    "plays_displayed": "Abbreviated play count transcribed exactly as displayed by Suno, e.g. 1.4K; no exact integer is inferred.",
+    "suno_version_label": "Label shown by Suno, such as COVER. This does not assert a particular original source, rights status, or version lineage."
   },
   "summary": {
     "official_collection_count": 91,
@@ -668,8 +671,108 @@
       "title": "[LP] Galactic Sunrise",
       "status": "official",
       "track_count": 8,
-      "songs": null,
-      "format": "LP"
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "emergence",
+          "title": "Emergence",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-13",
+          "created_on": "2025-12-13",
+          "duration": "3:24",
+          "plays": 785,
+          "displayed_style": "Intro",
+          "suno_version_label": "COVER"
+        },
+        {
+          "position": 2,
+          "song_id": "faces-of-time",
+          "title": "Faces of Time",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-13",
+          "created_on": "2025-12-13",
+          "duration": "1:28",
+          "plays": 559,
+          "displayed_style": "Calm",
+          "suno_version_label": "COVER"
+        },
+        {
+          "position": 3,
+          "song_id": "cosmic-wink",
+          "title": "Cosmic Wink",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-14",
+          "created_on": "2025-12-14",
+          "duration": "2:40",
+          "plays_displayed": "1.4K",
+          "displayed_style": "Synth Funk"
+        },
+        {
+          "position": 4,
+          "song_id": "turn-up-the-cool",
+          "title": "Turn up the cool",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-16",
+          "created_on": "2025-12-16",
+          "duration": "2:43",
+          "plays_displayed": "1.2K",
+          "displayed_style": "Synth Funk",
+          "suno_version_label": "COVER"
+        },
+        {
+          "position": 5,
+          "song_id": "no-hotels-in-outer-space",
+          "title": "No Hotels in Outer Space",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-17",
+          "created_on": "2025-12-17",
+          "duration": "2:51",
+          "plays_displayed": "16K",
+          "displayed_style": "Synth Funk",
+          "suno_version_label": "COVER",
+          "displayed_title": "No Hotels in Outer Spa...",
+          "title_note": "Provisional expansion of a truncated title; pending artist confirmation."
+        },
+        {
+          "position": 6,
+          "song_id": "my-state-not-your-limit",
+          "title": "My State, Not Your Limit",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-25",
+          "created_on": "2025-12-25",
+          "duration": "3:54",
+          "plays": 568,
+          "displayed_style": "Funk"
+        },
+        {
+          "position": 7,
+          "song_id": "we-rise",
+          "title": "We Rise",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-19",
+          "created_on": "2025-12-19",
+          "duration": "3:32",
+          "plays_displayed": "1.0K",
+          "displayed_style": "Ambient"
+        },
+        {
+          "position": 8,
+          "song_id": "credits-no-hotels-in-outer-space",
+          "title": "(Credits) No Hotels in Outer Space",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-19",
+          "created_on": "2025-12-19",
+          "duration": "3:08",
+          "plays": 294,
+          "displayed_style": "Instrumental",
+          "suno_version_label": "COVER",
+          "displayed_title": "(Credits) No Hotels in O...",
+          "title_note": "Provisional expansion of a truncated title; pending artist confirmation."
+        }
+      ],
+      "format": "LP",
+      "playlist_created_on": "2025-12-13",
+      "tracklist_observed_on": "2026-12-31"
     },
     {
       "id": "star-train",
