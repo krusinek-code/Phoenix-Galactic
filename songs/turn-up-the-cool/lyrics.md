@@ -2,8 +2,8 @@
 title: Turn up the cool
 artist: Phoenix Galactic
 slug: turn-up-the-cool
-lyric_status: artist_supplied_partial
-lyric_note: Ends with "at the speed of" as supplied; ending pending artist confirmation.
+lyric_status: artist_supplied
+lyric_note: Artist confirmed the ending "at the speed of" is intentional.
 created_on: 2025-12-16
 suno_status: published
 suno_displayed_date: 2025-12-16
