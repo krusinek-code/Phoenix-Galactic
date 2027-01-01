@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "song_id": "clarity",
+  "platform": "Suno",
+  "observations": [
+    {
+      "logged_on": "2026-12-31",
+      "plays": 541,
+      "source": "artist_supplied_suno_screenshot"
+    }
+  ]
+}

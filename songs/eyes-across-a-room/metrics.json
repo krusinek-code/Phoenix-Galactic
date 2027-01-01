@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "song_id": "eyes-across-a-room",
+  "platform": "Suno",
+  "observations": [
+    {
+      "logged_on": "2026-12-31",
+      "plays": 620,
+      "source": "artist_supplied",
+      "likes": 8,
+      "comments": 0
+    }
+  ]
+}
