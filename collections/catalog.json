@@ -581,7 +581,71 @@
       "title": "Untitled",
       "status": "official",
       "track_count": 5,
-      "songs": null
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "ive-been-thinkin-about-the-rules",
+          "title": "I've been thinkin about the rule...",
+          "title_note": "Title truncated in playlist screenshot; full title not yet confirmed.",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-22",
+          "created_on": "2026-01-22",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "1:13",
+          "plays_displayed": "3.4K",
+          "displayed_style": "Synth-Pop"
+        },
+        {
+          "position": 2,
+          "song_id": "is-it-better-to-have-secrets",
+          "title": "Is it better to have secrets,",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-22",
+          "created_on": "2026-01-22",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "1:44",
+          "plays": 548,
+          "displayed_style": "Synth-Pop"
+        },
+        {
+          "position": 3,
+          "song_id": "autonomous-being",
+          "title": "Autonomous being",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-22",
+          "created_on": "2026-01-22",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "0:54",
+          "plays": 413,
+          "displayed_style": "Funk"
+        },
+        {
+          "position": 4,
+          "song_id": "autonomous-being-02",
+          "title": "Autonomous being",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-22",
+          "created_on": "2026-01-22",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "1:09",
+          "plays": 476,
+          "displayed_style": "Funk"
+        },
+        {
+          "position": 5,
+          "song_id": "wear-your-badges",
+          "title": "Wear your badges",
+          "suno_status_note": "No Published label visible in the supplied playlist screenshot; status unconfirmed.",
+          "suno_displayed_date": "2026-01-22",
+          "created_on": "2026-01-22",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "0:36",
+          "plays": 266,
+          "displayed_style": "Funk"
+        }
+      ],
+      "playlist_created_on": "2026-01-22",
+      "tracklist_observed_on": "2026-12-31"
     },
     {
       "id": "dot",
