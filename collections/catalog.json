@@ -532,7 +532,54 @@
       "title": "access denied",
       "status": "official",
       "track_count": 4,
-      "songs": null
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "full-file",
+          "title": "Full File",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-02-27",
+          "created_on": "2026-02-27",
+          "duration": "2:39",
+          "plays": 502,
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 2,
+          "song_id": "high-value-wo-a-hs",
+          "title": "High Value Wo(a)hs",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-02",
+          "created_on": "2026-03-02",
+          "duration": "2:54",
+          "plays": 503,
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 3,
+          "song_id": "mhga",
+          "title": "MHGA",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-02",
+          "created_on": "2026-03-02",
+          "duration": "4:30",
+          "plays": 581,
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 4,
+          "song_id": "need-we-bleed",
+          "title": "NEED (we bleed)",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-02",
+          "created_on": "2026-03-02",
+          "duration": "2:59",
+          "plays": 693,
+          "displayed_style": "Synthcore"
+        }
+      ],
+      "playlist_created_on": "2026-02-27",
+      "tracklist_observed_on": "2027-01-01"
     },
     {
       "id": "visibility",
@@ -643,7 +690,13 @@
         }
       ],
       "playlist_created_on": "2026-02-24",
-      "tracklist_observed_on": "2027-01-01"
+      "tracklist_observed_on": "2027-01-01",
+      "distribution": {
+        "status": "not_yet_distributed",
+        "reported_on": "2027-01-01",
+        "source": "artist_supplied",
+        "note": "Artist reports the collection has not yet received a distribution release; all nine recordings are published on Suno."
+      }
     },
     {
       "id": "b",
