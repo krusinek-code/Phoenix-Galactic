@@ -518,7 +518,54 @@
       "title": "Honest",
       "status": "official",
       "track_count": 4,
-      "songs": null
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "hold-it",
+          "title": "Hold it",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-03",
+          "created_on": "2026-03-03",
+          "duration": "4:51",
+          "plays": 262,
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 2,
+          "song_id": "routes",
+          "title": "Routes",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-03",
+          "created_on": "2026-03-03",
+          "duration": "3:54",
+          "plays": 556,
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 3,
+          "song_id": "timing-matters-f-in-the-chat",
+          "title": "Timing Matters (F in the Chat)",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-03",
+          "created_on": "2026-03-03",
+          "duration": "3:32",
+          "plays": 537,
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 4,
+          "song_id": "draft-message-never-sent",
+          "title": "Draft Message (Never Sent)",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-03",
+          "created_on": "2026-03-03",
+          "duration": "3:13",
+          "plays": 462,
+          "displayed_style": "Phoenix Galactic"
+        }
+      ],
+      "playlist_created_on": "2026-03-03",
+      "tracklist_observed_on": "2027-01-01"
     },
     {
       "id": "harm",

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "song_id": "draft-message-never-sent",
+  "platform": "Suno",
+  "observations": [
+    {
+      "logged_on": "2027-01-01",
+      "plays": 462,
+      "likes": 1,
+      "comments": 0,
+      "source": "artist_supplied_and_suno_screenshot"
+    }
+  ]
+}
