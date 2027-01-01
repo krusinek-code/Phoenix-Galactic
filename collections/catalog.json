@@ -567,7 +567,72 @@
       "title": "We Were Just",
       "status": "official",
       "track_count": 5,
-      "songs": null
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "we-were-just",
+          "title": "We Were Just",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-23",
+          "created_on": "2026-01-23",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "1:27",
+          "plays": 901,
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 2,
+          "song_id": "monkey-dance",
+          "title": "Monkey Dance",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-22",
+          "created_on": "2026-01-22",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "0:54",
+          "plays": 793,
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 3,
+          "song_id": "oops",
+          "title": "Oops",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-23",
+          "created_on": "2026-01-22",
+          "date_note": "Artist confirmed this is the same recording as the Oops collection entry, which displays Jan 22. We Were Just displays Jan 23. Both playlist-displayed dates are retained; the original recording date remains Jan 22 and the reason for the discrepancy is unconfirmed.",
+          "duration": "0:57",
+          "plays": 818,
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 4,
+          "song_id": "fragile-cover",
+          "title": "Fragile",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-23",
+          "created_on": "2026-01-23",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "2:11",
+          "plays": 445,
+          "displayed_style": "Phoenix Galactic",
+          "suno_version_label": "COVER",
+          "cover_source": "artist_original"
+        },
+        {
+          "position": 5,
+          "song_id": "oops-02",
+          "title": "Oops",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-23",
+          "created_on": "2026-01-22",
+          "date_note": "Artist confirmed this is the same recording as the Oops collection entry, which displays Jan 22. We Were Just displays Jan 23. Both playlist-displayed dates are retained; the original recording date remains Jan 22 and the reason for the discrepancy is unconfirmed.",
+          "duration": "0:45",
+          "plays": 255,
+          "displayed_style": "Phoenix Galactic"
+        }
+      ],
+      "playlist_created_on": "2026-01-22",
+      "tracklist_observed_on": "2026-12-31"
     },
     {
       "id": "oops",
