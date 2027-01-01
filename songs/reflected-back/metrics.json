@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "song_id": "reflected-back",
+  "platform": "Suno",
+  "observations": [
+    {
+      "logged_on": "2026-12-31",
+      "plays": 574,
+      "likes": 4,
+      "comments": 0,
+      "source": "artist_supplied_and_suno_screenshot"
+    }
+  ]
+}

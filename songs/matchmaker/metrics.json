@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "song_id": "matchmaker",
+  "platform": "Suno",
+  "observations": [
+    {
+      "logged_on": "2026-12-31",
+      "plays": 371,
+      "likes": 1,
+      "comments": 0,
+      "source": "artist_supplied_and_suno_screenshot"
+    }
+  ]
+}
