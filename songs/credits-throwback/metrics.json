@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "song_id": "credits-throwback",
+  "platform": "Suno",
+  "observations": [
+    {
+      "logged_on": "2026-12-31",
+      "plays": 733,
+      "likes": 5,
+      "comments": 2,
+      "source": "artist_supplied_and_suno_screenshot"
+    }
+  ]
+}
