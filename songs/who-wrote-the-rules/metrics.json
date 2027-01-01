@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "song_id": "who-wrote-the-rules",
+  "platform": "Suno",
+  "observations": [
+    {
+      "logged_on": "2027-01-01",
+      "plays_displayed": "1.2K",
+      "likes": 20,
+      "comments": 0,
+      "source": "artist_supplied_and_suno_screenshot"
+    }
+  ]
+}

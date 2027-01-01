@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "song_id": "chi-me",
+  "platform": "Suno",
+  "observations": [
+    {
+      "logged_on": "2027-01-01",
+      "plays": 534,
+      "likes": 5,
+      "comments": 0,
+      "source": "artist_supplied_and_suno_screenshot"
+    }
+  ]
+}
