@@ -2,4 +2,4 @@
 
 **Artist statement (January 1, 2027):** “Full File is a response, in some ways, to Surf Through Death Time Pilots”
 
-The referenced work's canonical recording ID and source link are not yet established in the archive.
+The artist clarified that this refers to an external work by Time Pilots, not a Phoenix Galactic recording. The connection is described as an artistic response; no formal collaboration, shared credits, or source URL is asserted.
