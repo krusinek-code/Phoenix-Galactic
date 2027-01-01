@@ -546,7 +546,34 @@
       "title": "B",
       "status": "official",
       "track_count": 2,
-      "songs": null
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "ether-02",
+          "title": "ether",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-26",
+          "created_on": "2026-01-26",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "1:43",
+          "plays": 360,
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 2,
+          "song_id": "ether-03",
+          "title": "ether",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-26",
+          "created_on": "2026-01-26",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "1:47",
+          "plays_displayed": "1.2K",
+          "displayed_style": "Phoenix Galactic"
+        }
+      ],
+      "playlist_created_on": "2026-01-26",
+      "tracklist_observed_on": "2026-12-31"
     },
     {
       "id": "playlist-nam-e",

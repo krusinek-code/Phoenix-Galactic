@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "song_id": "ether-02",
+  "platform": "Suno",
+  "observations": [
+    {
+      "logged_on": "2026-12-31",
+      "plays": 360,
+      "likes": 0,
+      "comments": 0,
+      "source": "artist_supplied_and_suno_screenshot"
+    }
+  ]
+}
