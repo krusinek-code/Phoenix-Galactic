@@ -610,8 +610,33 @@
       "title": "[SP] Cached",
       "status": "official",
       "track_count": 2,
-      "songs": null,
-      "format": "SP"
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "cached",
+          "title": "Cached",
+          "suno_status": "published",
+          "created_on": "2026-01-19",
+          "date_note": "Recording creation date retained from Polarity; no Cached playlist-specific displayed date supplied.",
+          "duration": "5:16",
+          "plays": 331,
+          "displayed_style": "Synth-Pop"
+        },
+        {
+          "position": 2,
+          "song_id": "cached-2-0",
+          "title": "Cached 2.0",
+          "suno_status": "published",
+          "created_on": "2026-01-19",
+          "date_note": "Recording creation date retained from Polarity; no Cached playlist-specific displayed date supplied.",
+          "duration": "4:19",
+          "plays": 491,
+          "displayed_style": "Synth-Pop"
+        }
+      ],
+      "format": "SP",
+      "tracklist_observed_on": "2026-12-31",
+      "tracklist_source": "Artist confirmed the two existing recordings, Cached and Cached 2.0, in that order. Durations, creation dates, styles and plays carried over from Polarity screenshots taken on the same observation date; no separate playlist creation date, save count or displayed track dates supplied."
     },
     {
       "id": "polarity",
