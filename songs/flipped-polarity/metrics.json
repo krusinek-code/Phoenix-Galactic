@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "song_id": "flipped-polarity",
+  "platform": "Suno",
+  "observations": [
+    {
+      "logged_on": "2026-12-31",
+      "plays": 547,
+      "likes": 3,
+      "comments": 1,
+      "source": "artist_supplied_and_suno_screenshot"
+    }
+  ]
+}

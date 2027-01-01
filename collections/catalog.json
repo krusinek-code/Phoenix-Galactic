@@ -618,8 +618,121 @@
       "title": "[LP] [ Polarity ]",
       "status": "official",
       "track_count": 9,
-      "songs": null,
-      "format": "LP"
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "flipped-polarity",
+          "title": "[ Flipped Polarity ]",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-16",
+          "created_on": "2026-01-16",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "2:29",
+          "plays": 547,
+          "displayed_style": "New Retro Wave"
+        },
+        {
+          "position": 2,
+          "song_id": "synthesizers",
+          "title": "Synthesizers",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-17",
+          "created_on": "2026-01-15",
+          "date_note": "Artist confirmed this is the same recording as the Open Thoughts entry, which displays Jan 15. Polarity displays Jan 17. Both playlist-displayed dates are retained; the original recording date remains Jan 15 and the reason for the discrepancy is unconfirmed.",
+          "duration": "1:44",
+          "plays": 639,
+          "displayed_style": "Synth-Funk"
+        },
+        {
+          "position": 3,
+          "song_id": "dont",
+          "title": "don't",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-17",
+          "created_on": "2026-01-15",
+          "date_note": "Artist confirmed this is the same recording as the Open Thoughts entry, which displays Jan 15. Polarity displays Jan 17. Both playlist-displayed dates are retained; the original recording date remains Jan 15 and the reason for the discrepancy is unconfirmed.",
+          "duration": "1:28",
+          "plays": 523,
+          "displayed_style": "Funk",
+          "suno_version_label": "EXTEND 1"
+        },
+        {
+          "position": 4,
+          "song_id": "apologize",
+          "title": "apologize",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-17",
+          "created_on": "2026-01-15",
+          "date_note": "Artist confirmed this is the same recording as the Open Thoughts entry, which displays Jan 15. Polarity displays Jan 17. Both playlist-displayed dates are retained; the original recording date remains Jan 15 and the reason for the discrepancy is unconfirmed.",
+          "duration": "0:42",
+          "plays": 348,
+          "displayed_style": "Funk",
+          "suno_version_label": "EXTEND 1"
+        },
+        {
+          "position": 5,
+          "song_id": "reflected-back",
+          "title": "Reflected Back",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-17",
+          "created_on": "2026-01-17",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "2:18",
+          "plays": 574,
+          "displayed_style": "New Retro Wave"
+        },
+        {
+          "position": 6,
+          "song_id": "matchmaker",
+          "title": "Matchmaker",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-17",
+          "created_on": "2026-01-17",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "1:27",
+          "plays": 371,
+          "displayed_style": "New Retro Wave"
+        },
+        {
+          "position": 7,
+          "song_id": "tele-phonatic",
+          "title": "Tele-phonatic",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-18",
+          "created_on": "2026-01-18",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "2:47",
+          "plays": 550,
+          "displayed_style": "New Retro Wave"
+        },
+        {
+          "position": 8,
+          "song_id": "cached",
+          "title": "Cached",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-19",
+          "created_on": "2026-01-19",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "5:16",
+          "plays": 331,
+          "displayed_style": "Synth-Pop"
+        },
+        {
+          "position": 9,
+          "song_id": "cached-2-0",
+          "title": "Cached 2.0",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-19",
+          "created_on": "2026-01-19",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "4:19",
+          "plays": 491,
+          "displayed_style": "Synth-Pop"
+        }
+      ],
+      "format": "LP",
+      "playlist_created_on": "2026-01-16",
+      "tracklist_observed_on": "2026-12-31"
     },
     {
       "id": "open-thoughts",
