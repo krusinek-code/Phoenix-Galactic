@@ -1,0 +1,688 @@
+{
+  "schema_version": 1,
+  "artist": "Phoenix Galactic",
+  "platform": "Suno",
+  "profile": "@phxgalactic",
+  "observed_on": "2026-12-31",
+  "source": "Seven artist-supplied screenshots of the Suno profile's Playlists view (Recent). Artist designated the visible own-work collections as official releases as of this date.",
+  "semantics": {
+    "status": "Official means artist-designated as present in the official Suno release catalog by the observation date; it does not establish the individual release date, DSP distribution, or that every track entry is a distinct composition.",
+    "track_count": "Suno's displayed songs count, including any alternate recordings or repeated songs; counts are not a deduplicated song total.",
+    "songs": "null means track membership has not yet been inventoried; it is not an empty tracklist.",
+    "id": "Provisional local collection identifiers; collection IDs and song IDs are separate namespaces. Exact Suno playlist IDs/URLs have not been collected.",
+    "title": "Transcribed from the screenshot, with visible platform markers preserved. Truncated or ambiguous titles are flagged in title_note.",
+    "order": "Profile display order at observation, not asserted chronological release order.",
+    "scope": "Visible labeled playlists only; this is not an inventory of unpublished work or all profile songs."
+  },
+  "summary": {
+    "official_collection_count": 91,
+    "displayed_tracks_across_official_collections": 463,
+    "excluded_collection_count": 1,
+    "profile_displayed_song_count": 486
+  },
+  "collections": [
+    {
+      "id": "holes",
+      "title": "Holes",
+      "status": "official",
+      "track_count": 1,
+      "songs": null
+    },
+    {
+      "id": "rca-we-believe-in",
+      "title": "RCA - We Believe In...",
+      "status": "official",
+      "track_count": 3,
+      "songs": null,
+      "title_note": "truncated"
+    },
+    {
+      "id": "fermented",
+      "title": "Fermented",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "the-reformat",
+      "title": "The reFormat™",
+      "status": "official",
+      "track_count": 6,
+      "songs": null
+    },
+    {
+      "id": "mom-disco",
+      "title": "Mom Disco",
+      "status": "official",
+      "track_count": 7,
+      "songs": null
+    },
+    {
+      "id": "me-a-way-mo",
+      "title": "Me A Way Mo",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "i-a-synth",
+      "title": "I A Synth",
+      "status": "official",
+      "track_count": 8,
+      "songs": null
+    },
+    {
+      "id": "sincere",
+      "title": "Sincere",
+      "status": "official",
+      "track_count": 11,
+      "songs": null
+    },
+    {
+      "id": "mother-foundation",
+      "title": "Mother Foundation",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "social-alien-nation",
+      "title": "Social Alien Nation.",
+      "status": "official",
+      "track_count": 7,
+      "songs": null
+    },
+    {
+      "id": "light-v2",
+      "title": "Light V2",
+      "status": "official",
+      "track_count": 13,
+      "songs": null
+    },
+    {
+      "id": "closed-circuit",
+      "title": "Closed Circuit",
+      "status": "official",
+      "track_count": 14,
+      "songs": null
+    },
+    {
+      "id": "grid",
+      "title": "Grid",
+      "status": "official",
+      "track_count": 5,
+      "songs": null
+    },
+    {
+      "id": "garden-of-life",
+      "title": "Garden Of Life",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "union",
+      "title": "Union",
+      "status": "official",
+      "track_count": 6,
+      "songs": null
+    },
+    {
+      "id": "electric-spire",
+      "title": "Electric Spire ⚡",
+      "status": "official",
+      "track_count": 4,
+      "songs": null
+    },
+    {
+      "id": "higher-we",
+      "title": "Higher We",
+      "status": "official",
+      "track_count": 7,
+      "songs": null
+    },
+    {
+      "id": "the-bank",
+      "title": "The Bank",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "suno-hi",
+      "title": "Suno. Hi",
+      "status": "official",
+      "track_count": 8,
+      "songs": null
+    },
+    {
+      "id": "conversations",
+      "title": "Conversations",
+      "status": "official",
+      "track_count": 5,
+      "songs": null
+    },
+    {
+      "id": "the-record",
+      "title": "The Record",
+      "status": "official",
+      "track_count": 4,
+      "songs": null
+    },
+    {
+      "id": "desert-dessert",
+      "title": "Desert Dessert",
+      "status": "official",
+      "track_count": 3,
+      "songs": null
+    },
+    {
+      "id": "father-time",
+      "title": "Father Time",
+      "status": "official",
+      "track_count": 3,
+      "songs": null
+    },
+    {
+      "id": "currents",
+      "title": "Currents",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "the-interference-archives",
+      "title": "The Interference Archives,...",
+      "status": "official",
+      "track_count": 13,
+      "songs": null,
+      "title_note": "truncated"
+    },
+    {
+      "id": "the-transmission-archive",
+      "title": "The Transmission Archive...",
+      "status": "official",
+      "track_count": 28,
+      "songs": null,
+      "title_note": "truncated"
+    },
+    {
+      "id": "the-melodrama-archives",
+      "title": "The Melodrama Archives,...",
+      "status": "official",
+      "track_count": 19,
+      "songs": null,
+      "title_note": "truncated"
+    },
+    {
+      "id": "ghost-of-judgement",
+      "title": "Ghost Of Judgement",
+      "status": "official",
+      "track_count": 6,
+      "songs": null
+    },
+    {
+      "id": "the-other",
+      "title": "The Other",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "son-has",
+      "title": "Son has",
+      "status": "official",
+      "track_count": 11,
+      "songs": null
+    },
+    {
+      "id": "circuit-circus",
+      "title": "Circuit Circus",
+      "status": "official",
+      "track_count": 5,
+      "songs": null
+    },
+    {
+      "id": "orientation",
+      "title": "Orientation",
+      "status": "official",
+      "track_count": 6,
+      "songs": null
+    },
+    {
+      "id": "queen-of-swords",
+      "title": "Queen of Swords",
+      "status": "official",
+      "track_count": 1,
+      "songs": null
+    },
+    {
+      "id": "veine",
+      "title": "Veine",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "touche",
+      "title": "Touché",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "dgag",
+      "title": "DGAG",
+      "status": "official",
+      "track_count": 6,
+      "songs": null
+    },
+    {
+      "id": "read-me",
+      "title": "Read Me",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "random-pistachio-man",
+      "title": "Random Pistachio Man",
+      "status": "official",
+      "track_count": 3,
+      "songs": null
+    },
+    {
+      "id": "tomorrow",
+      "title": "Tomorrow",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "tiawwadn",
+      "title": "TIAWWADN (This is...",
+      "status": "official",
+      "track_count": 1,
+      "songs": null,
+      "title_note": "truncated"
+    },
+    {
+      "id": "soundation",
+      "title": "Soundation",
+      "status": "official",
+      "track_count": 6,
+      "songs": null
+    },
+    {
+      "id": "arpeggio-highway",
+      "title": "Arpeggio Highway",
+      "status": "official",
+      "track_count": 6,
+      "songs": null
+    },
+    {
+      "id": "heart",
+      "title": "Heart",
+      "status": "official",
+      "track_count": 1,
+      "songs": null
+    },
+    {
+      "id": "mister",
+      "title": "Mister",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "dig",
+      "title": "Dig",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "act-vinal",
+      "title": "Act Vinal",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "act-iv-invarient",
+      "title": "Act IV: _invarient",
+      "status": "official",
+      "track_count": 5,
+      "songs": null
+    },
+    {
+      "id": "act-ii-observatory",
+      "title": "Act II: Observatory",
+      "status": "official",
+      "track_count": 4,
+      "songs": null
+    },
+    {
+      "id": "act-iii-experimental",
+      "title": "Act III: Experimental...",
+      "status": "official",
+      "track_count": 7,
+      "songs": null,
+      "title_note": "truncated"
+    },
+    {
+      "id": "act-i-synthesizer-in-the",
+      "title": "Act I: Synthesizer In The...",
+      "status": "official",
+      "track_count": 8,
+      "songs": null,
+      "title_note": "truncated"
+    },
+    {
+      "id": "disturplayria",
+      "title": "Disturplayria",
+      "status": "official",
+      "track_count": 4,
+      "songs": null
+    },
+    {
+      "id": "pond-water",
+      "title": "Pond Water",
+      "status": "official",
+      "track_count": 6,
+      "songs": null
+    },
+    {
+      "id": "hobby",
+      "title": "Hobby",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "dont-call-it-a-b-side",
+      "title": "Don't call it a.. (B-Side)",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "dont-call-it-a",
+      "title": "Don't call it a..",
+      "status": "official",
+      "track_count": 3,
+      "songs": null
+    },
+    {
+      "id": "hello",
+      "title": "Hello.",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "folds",
+      "title": "Folds",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "04-06-2026",
+      "title": "04-06-2026",
+      "status": "official",
+      "track_count": 8,
+      "songs": null
+    },
+    {
+      "id": "transmissions",
+      "title": "Transmissions",
+      "status": "official",
+      "track_count": 4,
+      "songs": null
+    },
+    {
+      "id": "bells",
+      "title": "Bells",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "dry-heave",
+      "title": "Dry Heave",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "day-wonton",
+      "title": "Day Wonton",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "no",
+      "title": "No",
+      "status": "official",
+      "track_count": 1,
+      "songs": null
+    },
+    {
+      "id": "tower",
+      "title": "Tower",
+      "status": "official",
+      "track_count": 11,
+      "songs": null
+    },
+    {
+      "id": "to-werk",
+      "title": "To-WERK",
+      "status": "official",
+      "track_count": 3,
+      "songs": null
+    },
+    {
+      "id": "lights-and-phasers",
+      "title": "Lights & Phasers",
+      "status": "official",
+      "track_count": 4,
+      "songs": null
+    },
+    {
+      "id": "cartographesis",
+      "title": "Cartographesis",
+      "status": "official",
+      "track_count": 4,
+      "songs": null
+    },
+    {
+      "id": "ethics-department",
+      "title": "Ethics Department",
+      "status": "official",
+      "track_count": 6,
+      "songs": null
+    },
+    {
+      "id": "honest",
+      "title": "Honest",
+      "status": "official",
+      "track_count": 4,
+      "songs": null
+    },
+    {
+      "id": "harm",
+      "title": "Harm",
+      "status": "official",
+      "track_count": 7,
+      "songs": null
+    },
+    {
+      "id": "access-denied",
+      "title": "access denied",
+      "status": "official",
+      "track_count": 4,
+      "songs": null
+    },
+    {
+      "id": "visibility",
+      "title": "Visibility",
+      "status": "official",
+      "track_count": 9,
+      "songs": null
+    },
+    {
+      "id": "b",
+      "title": "B",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "playlist-nam-e",
+      "title": "Playlist Nam.e",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "party-shickin",
+      "title": "Party Shickin",
+      "status": "official",
+      "track_count": 1,
+      "songs": null
+    },
+    {
+      "id": "we-were-just",
+      "title": "We Were Just",
+      "status": "official",
+      "track_count": 5,
+      "songs": null
+    },
+    {
+      "id": "oops",
+      "title": "Oops",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "untitled",
+      "title": "Untitled",
+      "status": "official",
+      "track_count": 5,
+      "songs": null
+    },
+    {
+      "id": "dot",
+      "title": "·",
+      "status": "official",
+      "track_count": 2,
+      "songs": null,
+      "title_note": "uncertain glyph"
+    },
+    {
+      "id": "oracles-and-gods",
+      "title": "Oracles & Gods",
+      "status": "official",
+      "track_count": 11,
+      "songs": null
+    },
+    {
+      "id": "block-buster",
+      "title": "Block Buster",
+      "status": "official",
+      "track_count": 2,
+      "songs": null
+    },
+    {
+      "id": "cached",
+      "title": "[SP] Cached",
+      "status": "official",
+      "track_count": 2,
+      "songs": null,
+      "format": "SP"
+    },
+    {
+      "id": "polarity",
+      "title": "[LP] [ Polarity ]",
+      "status": "official",
+      "track_count": 9,
+      "songs": null,
+      "format": "LP"
+    },
+    {
+      "id": "open-thoughts",
+      "title": "[SP] Open Thoughts",
+      "status": "official",
+      "track_count": 3,
+      "songs": null,
+      "format": "SP"
+    },
+    {
+      "id": "nuclear-starship-furniture",
+      "title": "[LP] Nuclear Starship Furniture",
+      "status": "official",
+      "track_count": 7,
+      "songs": null,
+      "format": "LP",
+      "title_note": "expanded from cover art; displayed as [LP] Nuclear Starship..."
+    },
+    {
+      "id": "prescience",
+      "title": "[SP] Prescience",
+      "status": "official",
+      "track_count": 3,
+      "songs": null,
+      "format": "SP"
+    },
+    {
+      "id": "human-love",
+      "title": "[SP] Human Love",
+      "status": "official",
+      "track_count": 2,
+      "songs": null,
+      "format": "SP"
+    },
+    {
+      "id": "nowhere-to-go",
+      "title": "[LP] Nowhere To Go",
+      "status": "official",
+      "track_count": 8,
+      "songs": null,
+      "format": "LP"
+    },
+    {
+      "id": "singles",
+      "title": "[·] Singles",
+      "status": "official",
+      "track_count": 3,
+      "songs": null,
+      "title_note": "uncertain prefix glyph"
+    },
+    {
+      "id": "galactic-sunrise",
+      "title": "[LP] Galactic Sunrise",
+      "status": "official",
+      "track_count": 8,
+      "songs": null,
+      "format": "LP"
+    },
+    {
+      "id": "star-train",
+      "title": "[LP] Star Train",
+      "status": "official",
+      "track_count": 15,
+      "songs": null,
+      "format": "LP"
+    }
+  ],
+  "excluded": [
+    {
+      "title": "Other Artists",
+      "track_count": 18,
+      "reason": "Separate other-artists playlist; not counted as a Phoenix Galactic release collection."
+    }
+  ]
+}
