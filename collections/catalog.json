@@ -650,8 +650,39 @@
       "title": "[SP] Human Love",
       "status": "official",
       "track_count": 2,
-      "songs": null,
-      "format": "SP"
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "untitled-human-love",
+          "title": "Untitled (Human Love)",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-05",
+          "created_on": "2026-01-05",
+          "date_note": "Suno displayed Jan 5 without a year; 2026 inferred from the playlist creation date.",
+          "displayed_style": "Synth-Pop",
+          "duration": "4:28",
+          "plays": 778
+        },
+        {
+          "position": 2,
+          "song_id": "untitled-human-love-cover",
+          "title": "Untitled (Human Love) (...",
+          "title_truncated": true,
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-05",
+          "created_on": "2026-01-05",
+          "date_note": "Suno displayed Jan 5 without a year; 2026 inferred from the playlist creation date.",
+          "displayed_style": "Synth-Pop",
+          "duration": "4:36",
+          "plays": 332,
+          "suno_version_label": "COVER",
+          "cover_source": "artist_original"
+        }
+      ],
+      "format": "SP",
+      "playlist_created_on": "2026-01-05",
+      "tracklist_observed_on": "2026-12-31",
+      "saves": 1
     },
     {
       "id": "nowhere-to-go",
