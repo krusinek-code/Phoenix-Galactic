@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "song_id": "how-dare-you-look-my-way",
+  "platform": "Suno",
+  "observations": [
+    {
+      "logged_on": "2026-12-31",
+      "plays": 403,
+      "likes": 0,
+      "comments": 0,
+      "source": "artist_supplied_and_suno_screenshot"
+    }
+  ]
+}
