@@ -661,11 +661,53 @@
     },
     {
       "id": "singles",
-      "title": "[·] Singles",
+      "title": "[▪] Singles",
       "status": "official",
       "track_count": 3,
-      "songs": null,
-      "title_note": "uncertain prefix glyph"
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "invasion",
+          "title": "Invasion",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-17",
+          "created_on": "2025-12-17",
+          "duration": "3:08",
+          "plays": 481,
+          "displayed_style": "Synth Pads",
+          "suno_version_label": "COVER",
+          "cover_source": "artist_original"
+        },
+        {
+          "position": 2,
+          "song_id": "driving-me-mad",
+          "title": "Driving Me Mad",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-17",
+          "created_on": "2025-12-17",
+          "duration": "3:24",
+          "plays_displayed": "1.2K",
+          "displayed_style": "Dream Synth Pop",
+          "suno_version_label": "COVER",
+          "cover_source": "artist_original"
+        },
+        {
+          "position": 3,
+          "song_id": "heart",
+          "title": "Heart",
+          "suno_status": "published",
+          "suno_displayed_date": "2025-12-18",
+          "created_on": "2025-12-18",
+          "duration": "2:12",
+          "plays_displayed": "1.2K",
+          "displayed_style": "Synth",
+          "suno_version_label": "COVER",
+          "cover_source": "artist_original"
+        }
+      ],
+      "title_note": "Square-like prefix glyph transcribed from the larger playlist screenshot; exact Unicode character may differ.",
+      "playlist_created_on": "2025-12-17",
+      "tracklist_observed_on": "2026-12-31"
     },
     {
       "id": "galactic-sunrise",
