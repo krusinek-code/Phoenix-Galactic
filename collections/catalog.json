@@ -20,7 +20,8 @@
     "suno_version_label": "Label shown by Suno, such as COVER. This does not assert a particular original source, rights status, or version lineage.",
     "cover_source": "Artist-confirmed source ownership. Current artist convention: Suno COVER labels in the Phoenix Galactic catalog refer to the artist's own material unless the artist explicitly identifies an exception. Individual exceptions should be recorded explicitly; source recording IDs may remain unknown.",
     "saves": "Displayed playlist save count as of tracklist_observed_on.",
-    "cover_source_type": "More specific provenance of a cover, when supplied by the artist. A value of artist_suno_generation indicates a prior Suno generation made by the artist; source recording ID may remain unknown."
+    "cover_source_type": "More specific provenance of a cover, when supplied by the artist. A value of artist_suno_generation indicates a prior Suno generation made by the artist; source recording ID may remain unknown.",
+    "distribution": "Artist-reported distribution status and shipment date, separate from Suno playlist creation, track creation, and DSP release dates. Exact DSP release dates and distributed tracklists require separate confirmation."
   },
   "summary": {
     "official_collection_count": 91,
@@ -625,8 +626,49 @@
       "title": "[SP] Open Thoughts",
       "status": "official",
       "track_count": 3,
-      "songs": null,
-      "format": "SP"
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "synthesizers",
+          "title": "Synthesizers",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-15",
+          "created_on": "2026-01-15",
+          "date_note": "Suno displayed Jan 15 without a year; 2026 inferred from the playlist creation date.",
+          "duration": "1:44",
+          "plays": 639,
+          "displayed_style": "Synth-Funk"
+        },
+        {
+          "position": 2,
+          "song_id": "dont",
+          "title": "don't",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-15",
+          "created_on": "2026-01-15",
+          "date_note": "Suno displayed Jan 15 without a year; 2026 inferred from the playlist creation date.",
+          "duration": "1:28",
+          "plays": 523,
+          "displayed_style": "Funk",
+          "suno_version_label": "EXTEND 1"
+        },
+        {
+          "position": 3,
+          "song_id": "apologize",
+          "title": "apologize",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-15",
+          "created_on": "2026-01-15",
+          "date_note": "Suno displayed Jan 15 without a year; 2026 inferred from the playlist creation date.",
+          "duration": "0:42",
+          "plays": 348,
+          "displayed_style": "Funk",
+          "suno_version_label": "EXTEND 1"
+        }
+      ],
+      "format": "SP",
+      "playlist_created_on": "2026-01-15",
+      "tracklist_observed_on": "2026-12-31"
     },
     {
       "id": "nuclear-starship-furniture",
@@ -723,7 +765,14 @@
       "title_note": "expanded from cover art; displayed as [LP] Nuclear Starship...",
       "playlist_created_on": "2026-01-12",
       "tracklist_observed_on": "2026-12-31",
-      "saves": 1
+      "saves": 1,
+      "distribution": {
+        "status": "distributed",
+        "shipped_on": "2026-01-12",
+        "reported_on": "2026-12-31",
+        "source": "artist_supplied",
+        "date_note": "Artist reports the album is out on distro and was shipped January 12, 2026. Ship date is not assumed to be the DSP public release date or to establish the exact distributed tracklist."
+      }
     },
     {
       "id": "prescience",

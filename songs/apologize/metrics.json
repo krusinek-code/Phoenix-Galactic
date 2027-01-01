@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "song_id": "apologize",
+  "platform": "Suno",
+  "observations": [
+    {
+      "logged_on": "2026-12-31",
+      "plays": 348,
+      "likes": 4,
+      "comments": 1,
+      "source": "artist_supplied_and_suno_screenshot"
+    }
+  ]
+}
