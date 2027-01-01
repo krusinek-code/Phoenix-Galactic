@@ -525,7 +525,95 @@
       "title": "Harm",
       "status": "official",
       "track_count": 7,
-      "songs": null
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "buckaroo-cover",
+          "title": "Buckaroo",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-02",
+          "created_on": "2026-03-02",
+          "duration": "3:58",
+          "plays": 527,
+          "displayed_style": "Phoenix Galactic",
+          "suno_version_label": "COVER",
+          "cover_source": "artist_original"
+        },
+        {
+          "position": 2,
+          "song_id": "buckaroo-cover-02",
+          "title": "Buckaroo",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-02",
+          "created_on": "2026-03-02",
+          "duration": "4:22",
+          "plays": 419,
+          "displayed_style": "Synth-Pop",
+          "suno_version_label": "COVER",
+          "cover_source": "artist_original"
+        },
+        {
+          "position": 3,
+          "song_id": "lean-in",
+          "title": "Lean In",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-02",
+          "created_on": "2026-03-02",
+          "duration": "3:05",
+          "plays": 404,
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 4,
+          "song_id": "remove-blindfold-cover",
+          "title": "Remove Blindfold",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-02",
+          "created_on": "2026-03-02",
+          "duration": "4:45",
+          "plays": 437,
+          "displayed_style": "Phoenix Galactic",
+          "suno_version_label": "COVER",
+          "cover_source": "artist_original"
+        },
+        {
+          "position": 5,
+          "song_id": "40-year-old-cover",
+          "title": "40 year old..",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-02",
+          "created_on": "2026-03-02",
+          "duration": "3:29",
+          "plays_displayed": "1.3K",
+          "displayed_style": "Phoenix Galactic",
+          "suno_version_label": "COVER",
+          "cover_source": "artist_original"
+        },
+        {
+          "position": 6,
+          "song_id": "architect-of-fire",
+          "title": "Architect of Fire",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-03",
+          "created_on": "2026-03-03",
+          "duration": "3:57",
+          "plays": 547,
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 7,
+          "song_id": "inspired-by-harm",
+          "title": "Inspired by Harm",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-03",
+          "created_on": "2026-03-03",
+          "duration": "0:31",
+          "plays": 472,
+          "displayed_style": "Me"
+        }
+      ],
+      "playlist_created_on": "2026-03-02",
+      "tracklist_observed_on": "2027-01-01"
     },
     {
       "id": "access-denied",
