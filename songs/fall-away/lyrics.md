@@ -3,6 +3,7 @@ title: Fall Away
 artist: Phoenix Galactic
 slug: fall-away
 lyric_status: artist_supplied
+created_on: 2025-10-24
 suno_status: published
 suno_displayed_date: 2025-12-04
 duration: 2:56
