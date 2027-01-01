@@ -633,9 +633,97 @@
       "title": "[LP] Nuclear Starship Furniture",
       "status": "official",
       "track_count": 7,
-      "songs": null,
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "nuclear-starship-furniture",
+          "title": "Nuclear Starship Furniture",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-12",
+          "created_on": "2026-01-12",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "3:49",
+          "plays": 690,
+          "displayed_style": "Synthwave"
+        },
+        {
+          "position": 2,
+          "song_id": "highway-of-ideas",
+          "title": "Highway of Ideas",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-12",
+          "created_on": "2026-01-12",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "3:50",
+          "plays_displayed": "1.3K",
+          "displayed_style": "New Retro Wave"
+        },
+        {
+          "position": 3,
+          "song_id": "dust",
+          "title": "Dust",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-13",
+          "created_on": "2026-01-13",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "3:34",
+          "plays": 441,
+          "displayed_style": "New Retro Wave"
+        },
+        {
+          "position": 4,
+          "song_id": "cognitive-polyphony",
+          "title": "Cognitive Polyphony",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-14",
+          "created_on": "2026-01-14",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "4:19",
+          "plays_displayed": "1.1K",
+          "displayed_style": "Funk"
+        },
+        {
+          "position": 5,
+          "song_id": "99-bottles",
+          "title": "99 Bottles",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-14",
+          "created_on": "2026-01-14",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "3:33",
+          "plays": 795,
+          "displayed_style": "Funk"
+        },
+        {
+          "position": 6,
+          "song_id": "cosmic-police",
+          "title": "Cosmic Police",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-14",
+          "created_on": "2026-01-14",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "3:19",
+          "plays_displayed": "1.7K",
+          "displayed_style": "Synth Pop"
+        },
+        {
+          "position": 7,
+          "song_id": "synthesizers-talk",
+          "title": "Synthesizers Talk",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-01-15",
+          "created_on": "2026-01-15",
+          "date_note": "Suno displayed the date without a year; 2026 inferred from the playlist creation date.",
+          "duration": "3:37",
+          "plays_displayed": "1.3K",
+          "displayed_style": "Synth"
+        }
+      ],
       "format": "LP",
-      "title_note": "expanded from cover art; displayed as [LP] Nuclear Starship..."
+      "title_note": "expanded from cover art; displayed as [LP] Nuclear Starship...",
+      "playlist_created_on": "2026-01-12",
+      "tracklist_observed_on": "2026-12-31",
+      "saves": 1
     },
     {
       "id": "prescience",

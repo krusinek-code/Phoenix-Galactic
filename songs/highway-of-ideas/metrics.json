@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "song_id": "highway-of-ideas",
+  "platform": "Suno",
+  "observations": [
+    {
+      "logged_on": "2026-12-31",
+      "plays_displayed": "1.3K",
+      "likes": 5,
+      "comments": 1,
+      "source": "artist_supplied_and_suno_screenshot"
+    }
+  ]
+}
