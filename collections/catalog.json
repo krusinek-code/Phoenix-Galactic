@@ -448,7 +448,54 @@
       "title": "Transmissions",
       "status": "official",
       "track_count": 4,
-      "songs": null
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "space",
+          "title": "Space",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-25",
+          "created_on": "2026-03-25",
+          "duration": "4:54",
+          "plays_displayed": "1.2K",
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 2,
+          "song_id": "transmission-342039",
+          "title": "Transmission 342039",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-25",
+          "created_on": "2026-03-25",
+          "duration": "3:55",
+          "plays_displayed": "1.2K",
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 3,
+          "song_id": "version",
+          "title": "Version",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-25",
+          "created_on": "2026-03-25",
+          "duration": "3:19",
+          "plays_displayed": "1.2K",
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 4,
+          "song_id": "in-sight",
+          "title": "In sight",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-25",
+          "created_on": "2026-03-25",
+          "duration": "3:03",
+          "plays_displayed": "1.6K",
+          "displayed_style": "Phoenix Galactic"
+        }
+      ],
+      "playlist_created_on": "2026-03-25",
+      "tracklist_observed_on": "2027-01-01"
     },
     {
       "id": "bells",
