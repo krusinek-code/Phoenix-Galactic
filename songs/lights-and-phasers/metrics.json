@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "song_id": "lights-and-phasers",
+  "platform": "Suno",
+  "observations": [
+    {
+      "logged_on": "2027-01-01",
+      "plays_displayed": "1.8K",
+      "likes": 7,
+      "comments": 1,
+      "source": "artist_supplied_and_suno_screenshot"
+    }
+  ]
+}
