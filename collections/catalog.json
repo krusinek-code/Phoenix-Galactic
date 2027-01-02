@@ -469,7 +469,32 @@
       "title": "Day Wonton",
       "status": "official",
       "track_count": 2,
-      "songs": null
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "implicate-me",
+          "title": "Implicate me",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-22",
+          "created_on": "2026-03-22",
+          "duration": "3:31",
+          "plays_displayed": "1.2K",
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 2,
+          "song_id": "tall",
+          "title": "Tall",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-22",
+          "created_on": "2026-03-22",
+          "duration": "2:45",
+          "plays_displayed": "1.2K",
+          "displayed_style": "Phoenix Galactic"
+        }
+      ],
+      "playlist_created_on": "2026-03-22",
+      "tracklist_observed_on": "2027-01-01"
     },
     {
       "id": "no",
