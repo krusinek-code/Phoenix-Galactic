@@ -487,7 +487,32 @@
       "title": "Dry Heave",
       "status": "official",
       "track_count": 2,
-      "songs": null
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "hea-ven",
+          "title": "Hea-ven",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-24",
+          "created_on": "2026-03-24",
+          "duration": "4:31",
+          "plays_displayed": "1.2K",
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 2,
+          "song_id": "hea-ven-02",
+          "title": "Hea-ven",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-24",
+          "created_on": "2026-03-24",
+          "duration": "4:27",
+          "plays_displayed": "1.2K",
+          "displayed_style": "Phoenix Galactic"
+        }
+      ],
+      "playlist_created_on": "2026-03-24",
+      "tracklist_observed_on": "2027-01-01"
     },
     {
       "id": "day-wonton",
