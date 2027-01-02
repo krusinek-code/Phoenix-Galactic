@@ -434,7 +434,32 @@
       "title": "Folds",
       "status": "official",
       "track_count": 2,
-      "songs": null
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "blindfolded-hope",
+          "title": "Blindfolded Hope",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-04-08",
+          "created_on": "2026-04-08",
+          "duration": "2:51",
+          "plays_displayed": "1.3K",
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 2,
+          "song_id": "hard-drives-full",
+          "title": "Hard Drive’s Full",
+          "suno_status_note": "No Published label visible in the supplied playlist screenshot; status unconfirmed.",
+          "suno_displayed_date": "2026-04-08",
+          "created_on": "2026-04-08",
+          "duration": "1:34",
+          "plays": 130,
+          "displayed_style": "Phoenix Galactic"
+        }
+      ],
+      "playlist_created_on": "2026-04-08",
+      "tracklist_observed_on": "2027-01-02"
     },
     {
       "id": "04-06-2026",
