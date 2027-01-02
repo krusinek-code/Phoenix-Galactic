@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "song_id": "threads-threads",
+  "platform": "Suno",
+  "observations": [
+    {
+      "logged_on": "2027-01-02",
+      "plays_displayed": "1.3K",
+      "likes": 2,
+      "comments": 0,
+      "source": "artist_supplied_and_suno_screenshot"
+    }
+  ]
+}
