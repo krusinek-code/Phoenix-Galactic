@@ -476,7 +476,24 @@
       "title": "No",
       "status": "official",
       "track_count": 1,
-      "songs": null
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "no-strategy-cover",
+          "title": "No strategy",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-10",
+          "created_on": "2026-03-10",
+          "duration": "0:29",
+          "plays_displayed": "1.2K",
+          "displayed_style": "Phoenix Galactic",
+          "suno_version_label": "COVER",
+          "cover_source": "artist_original",
+          "cover_source_note": "Artist confirms Suno COVER was used on their own song as a production technique to create the desired output; exact source recording unconfirmed."
+        }
+      ],
+      "playlist_created_on": "2026-03-10",
+      "tracklist_observed_on": "2027-01-01"
     },
     {
       "id": "tower",
