@@ -483,7 +483,131 @@
       "title": "Tower",
       "status": "official",
       "track_count": 11,
-      "songs": null
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "cake",
+          "title": "CAKE",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-09",
+          "created_on": "2026-03-09",
+          "duration": "2:13",
+          "plays": 890,
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 2,
+          "song_id": "bodies",
+          "title": "Bodies",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-09",
+          "created_on": "2026-03-09",
+          "duration": "3:04",
+          "plays": 956,
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 3,
+          "song_id": "tower",
+          "title": "Tower",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-09",
+          "created_on": "2026-03-09",
+          "duration": "2:16",
+          "plays": 887,
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 4,
+          "song_id": "i-speak-boy",
+          "title": "I Speak Boy",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-09",
+          "created_on": "2026-03-09",
+          "duration": "2:22",
+          "plays_displayed": "1.0K",
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 5,
+          "song_id": "one-eye",
+          "title": "One Eye",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-09",
+          "created_on": "2026-03-09",
+          "duration": "4:17",
+          "plays": 972,
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 6,
+          "song_id": "notice",
+          "title": "Notice",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-09",
+          "created_on": "2026-03-09",
+          "duration": "4:15",
+          "plays_displayed": "1.2K",
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 7,
+          "song_id": "notice-02",
+          "title": "Notice",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-09",
+          "created_on": "2026-03-09",
+          "duration": "4:09",
+          "plays_displayed": "1.1K",
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 8,
+          "song_id": "staring-at-the-sun",
+          "title": "Staring at the Sun",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-09",
+          "created_on": "2026-03-09",
+          "duration": "4:03",
+          "plays_displayed": "1.0K",
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 9,
+          "song_id": "outro",
+          "title": "Outro",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-09",
+          "created_on": "2026-03-09",
+          "duration": "1:39",
+          "plays": 900,
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 10,
+          "song_id": "outro-02",
+          "title": "Outro",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-09",
+          "created_on": "2026-03-09",
+          "duration": "1:47",
+          "plays_displayed": "1.0K",
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 11,
+          "song_id": "outro-03",
+          "title": "Outro",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-09",
+          "created_on": "2026-03-09",
+          "duration": "2:26",
+          "plays_displayed": "1.1K",
+          "displayed_style": "Phoenix Galactic"
+        }
+      ],
+      "playlist_created_on": "2026-03-09",
+      "tracklist_observed_on": "2027-01-01"
     },
     {
       "id": "to-werk",
