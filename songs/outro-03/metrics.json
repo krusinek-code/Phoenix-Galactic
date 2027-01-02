@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "song_id": "outro-03",
+  "platform": "Suno",
+  "observations": [
+    {
+      "logged_on": "2027-01-01",
+      "plays_displayed": "1.1K",
+      "likes": 2,
+      "comments": 1,
+      "source": "artist_supplied_and_suno_screenshot"
+    }
+  ]
+}
