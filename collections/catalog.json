@@ -490,7 +490,43 @@
       "title": "To-WERK",
       "status": "official",
       "track_count": 3,
-      "songs": null
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "transmission-24293",
+          "title": "Transmission 24293",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-06",
+          "created_on": "2026-03-06",
+          "duration": "1:00",
+          "plays_displayed": "1.0K",
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 2,
+          "song_id": "integrate-me",
+          "title": "Integrate Me",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-06",
+          "created_on": "2026-03-06",
+          "duration": "2:57",
+          "plays": 714,
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 3,
+          "song_id": "cake",
+          "title": "CAKE",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-09",
+          "created_on": "2026-03-09",
+          "duration": "2:13",
+          "plays": 890,
+          "displayed_style": "Phoenix Galactic"
+        }
+      ],
+      "playlist_created_on": "2026-03-06",
+      "tracklist_observed_on": "2027-01-01"
     },
     {
       "id": "lights-and-phasers",
