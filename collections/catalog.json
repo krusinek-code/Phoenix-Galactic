@@ -504,7 +504,56 @@
       "title": "Cartographesis",
       "status": "official",
       "track_count": 4,
-      "songs": null
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "post-rupture-physics",
+          "title": "Post-Rupture Physics",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-05",
+          "created_on": "2026-03-05",
+          "duration": "3:52",
+          "plays": 609,
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 2,
+          "song_id": "mirror-with-more-than-one-face",
+          "title": "Mirror With More Than One Face",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-05",
+          "created_on": "2026-03-05",
+          "duration": "4:08",
+          "plays": 720,
+          "displayed_style": "Phoenix Galactic",
+          "displayed_title": "Mirror With More Than One Fa...",
+          "title_note": "Provisional expansion of a truncated title; pending artist confirmation."
+        },
+        {
+          "position": 3,
+          "song_id": "signal-keeper",
+          "title": "Signal Keeper",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-05",
+          "created_on": "2026-03-05",
+          "duration": "4:42",
+          "plays": 729,
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 4,
+          "song_id": "let-the-system-play",
+          "title": "Let the System Play",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-05",
+          "created_on": "2026-03-05",
+          "duration": "3:32",
+          "plays": 872,
+          "displayed_style": "Phoenix Galactic"
+        }
+      ],
+      "playlist_created_on": "2026-03-05",
+      "tracklist_observed_on": "2027-01-01"
     },
     {
       "id": "ethics-department",
