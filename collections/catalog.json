@@ -511,7 +511,78 @@
       "title": "Ethics Department",
       "status": "official",
       "track_count": 6,
-      "songs": null
+      "songs": [
+        {
+          "position": 1,
+          "song_id": "stress-test",
+          "title": "Stress Test",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-03",
+          "created_on": "2026-03-03",
+          "duration": "3:00",
+          "plays": 702,
+          "displayed_style": "Phoenix Galactic Cinematic ...",
+          "displayed_style_truncated": true
+        },
+        {
+          "position": 2,
+          "song_id": "can-you-hear-me",
+          "title": "Can you hear me?",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-03",
+          "created_on": "2026-03-03",
+          "duration": "3:58",
+          "plays": 660,
+          "displayed_style": "Phoenix Galactic Cinematic ...",
+          "displayed_style_truncated": true
+        },
+        {
+          "position": 3,
+          "song_id": "the-human-variable",
+          "title": "The Human Variable",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-03",
+          "created_on": "2026-03-03",
+          "duration": "3:43",
+          "plays": 608,
+          "displayed_style": "Electropop"
+        },
+        {
+          "position": 4,
+          "song_id": "inverse-human-variable",
+          "title": "Inverse Human Variable",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-03",
+          "created_on": "2026-03-03",
+          "duration": "4:01",
+          "plays": 672,
+          "displayed_style": "Electropop"
+        },
+        {
+          "position": 5,
+          "song_id": "signal-realization",
+          "title": "Signal Realization",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-04",
+          "created_on": "2026-03-04",
+          "duration": "2:14",
+          "plays": 781,
+          "displayed_style": "Phoenix Galactic"
+        },
+        {
+          "position": 6,
+          "song_id": "lion-heart",
+          "title": "Lion Heart",
+          "suno_status": "published",
+          "suno_displayed_date": "2026-03-04",
+          "created_on": "2026-03-04",
+          "duration": "3:29",
+          "plays": 773,
+          "displayed_style": "Phoenix Galactic"
+        }
+      ],
+      "playlist_created_on": "2026-03-03",
+      "tracklist_observed_on": "2027-01-01"
     },
     {
       "id": "honest",

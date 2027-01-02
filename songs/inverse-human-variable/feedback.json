@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "song_id": "inverse-human-variable",
+  "platform": "Suno",
+  "comments": [
+    {
+      "logged_on": "2027-01-01",
+      "display_name": "Falling Planets",
+      "relative_posted_time_displayed": "43w ago",
+      "track_timestamp": "00:43",
+      "text": "This song is really thought-provoking and cool, and I love how it turns the idea of AI and connection into something mysterious and surprisingly emotional.👍👍",
+      "source": "artist_supplied_public_comment",
+      "replies": [
+        {
+          "logged_on": "2027-01-01",
+          "display_name": "Phoenix Galactic",
+          "profile_url": "https://suno.com/@phxgalactic",
+          "role": "creator",
+          "relative_posted_time_displayed": "43w ago",
+          "text": "Thank you! Your thoughtful note ignited one of those sparks 💜",
+          "source": "artist_supplied_public_comment"
+        }
+      ]
+    }
+  ]
+}
